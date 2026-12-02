@@ -1,0 +1,15 @@
+py -m venv .venv
+
+source .venv/Scripts/activate
+
+which pip
+/c/Users/Jonathane/Documents/Work-dev/Python/BasePy/15-use_env/.venv/Scripts/pip
+(.venv) 
+
+pip freeze 
+
+créer un fichier avec la liste des dépendances du projet
+
+pip freeze > requirements.txt
+
+py -m pip install -r requirements.txt
